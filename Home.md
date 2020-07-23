@@ -6,7 +6,7 @@ Short story long:
 
 Offline 'Turnaj' pre testovanie faceit dota bota
 
-Discord: https://discord.gg/Ney3yF
+Discord: https://discord.gg/uVcVsSp
 
 registrace na 1. týžden do 12.7.2020
 
